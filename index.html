@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Allegro Pianos</title>
+<meta name="description" content="Pianoforti dal 1987. Venda, aluguel, afinação e restauro de pianos, com atendimento em chat guiado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <aside class="side">
+    <div class="brand">
+      <div class="mark" aria-hidden="true"><i></i><i class="b"></i><i></i><i class="b"></i><i></i></div>
+      <div>
+        <h1>Casa Allegro</h1>
+        <p>Pianoforti dal 1987<br>Venda, aluguel, afinação e restauro</p>
+      </div>
+    </div>
+    <span class="online">Atendimento guiado</span>
+    <div class="side-more">
+      <ul class="info">
+        <li><span>Bottega</span>Seg a sáb, 9h às 18h</li>
+        <li><span>Officina</span>Seg a sex, 8h às 17h</li>
+        <li><span>Marche</span>Yamaha, Kawai, Steinway</li>
+      </ul>
+      <div class="keys" id="keys" aria-hidden="true"></div>
+    </div>
+  </aside>
+
+  <section class="chat" aria-label="Conversa com a Casa Allegro">
+    <div class="log" id="log" role="log" aria-live="polite"></div>
+    <form class="bar" id="form" autocomplete="off">
+      <input id="field" type="text" aria-label="Sua resposta" placeholder="Escolha uma opção acima" disabled>
+      <button id="send" type="submit" disabled>Enviar</button>
+    </form>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
